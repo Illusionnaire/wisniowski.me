@@ -6,8 +6,29 @@
     <description>Recent content in Categories on The Wisniowski Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Australia</title>
+      <link>http://localhost:1313/categories/australia/</link>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/australia/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tasmania</title>
+      <link>http://localhost:1313/categories/tasmania/</link>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/tasmania/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Travel</title>
+      <link>http://localhost:1313/categories/travel/</link>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/categories/travel/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Singapore</title>
       <link>http://localhost:1313/categories/singapore/</link>
@@ -16,31 +37,10 @@
       <description></description>
     </item>
     <item>
-      <title>Travel</title>
-      <link>http://localhost:1313/categories/travel/</link>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/travel/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Vietnam</title>
       <link>http://localhost:1313/categories/vietnam/</link>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
       <guid>http://localhost:1313/categories/vietnam/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Australia</title>
-      <link>http://localhost:1313/categories/australia/</link>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/australia/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Tasmania</title>
-      <link>http://localhost:1313/categories/tasmania/</link>
-      <pubDate>Sun, 21 Jun 2026 08:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/categories/tasmania/</guid>
       <description></description>
     </item>
     <item>

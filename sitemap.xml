@@ -2,38 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/categories/australia/</loc>
+    <lastmod>2026-12-20T08:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/post-34/</loc>
+    <lastmod>2026-12-20T08:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/blog/</loc>
+    <lastmod>2026-12-20T08:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/</loc>
     <lastmod>2026-12-20T08:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
     <lastmod>2026-12-20T08:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/blog/post-33/</loc>
-    <lastmod>2026-12-19T08:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-20T08:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>http://localhost:1313/categories/tasmania/</loc>
+    <lastmod>2026-12-20T08:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/travel/</loc>
+    <lastmod>2026-12-20T08:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/travel/</loc>
+    <lastmod>2026-12-20T08:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/year-2026/</loc>
+    <lastmod>2026-12-20T08:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/blog/post-33/</loc>
     <lastmod>2026-12-19T08:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/singapore/</loc>
     <lastmod>2026-12-19T08:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-12-19T08:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/travel/</loc>
-    <lastmod>2026-12-19T08:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/travel/</loc>
-    <lastmod>2026-12-19T08:00:00+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/categories/vietnam/</loc>
     <lastmod>2026-12-19T08:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/year-2026/</loc>
-    <lastmod>2026-12-19T08:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/australia/</loc>
-    <lastmod>2026-12-18T08:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/blog/post-32/</loc>
     <lastmod>2026-12-18T08:00:00+00:00</lastmod>
@@ -42,9 +48,6 @@
     <lastmod>2026-08-29T08:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/blog/post-30/</loc>
-    <lastmod>2026-06-21T08:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/tasmania/</loc>
     <lastmod>2026-06-21T08:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/blog/post-29/</loc>
